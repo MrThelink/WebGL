@@ -4,9 +4,7 @@ import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
 import {HDRLoader} from 'three/addons/loaders/HDRLoader.js';
 import {VRButton} from 'three/addons/webxr/VRButton.js';
-import {
-  XRControllerModelFactory,
-} from 'three/addons/webxr/XRControllerModelFactory.js';
+import {XRControllerModelFactory} from 'three/addons/webxr/XRControllerModelFactory.js';
 
 // Global variables
 let camera, scene, renderer, controls;
@@ -154,7 +152,7 @@ function initVR() {
       );
 
       // 3. Shift sword forward (-Z) so the handle sits at the controller origin
-      model.position.set(0, 0, -0.10);
+      model.position.set(0, 0, -0.1);
 
       controllerGrip2.add(model);
     },
@@ -278,7 +276,6 @@ function onWindowResize() {
   camera.updateProjectionMatrix();
   renderer.setSize(window.innerWidth, window.innerHeight);
 
-  
   camera.aspect = window.innerWidth / window.innerHeight;
   camera.updateProjectionMatrix();
   renderer.setSize(window.innerWidth, window.innerHeight);
